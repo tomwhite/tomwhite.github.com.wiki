@@ -16,7 +16,7 @@ Not-too-big textbook that assumes very little biology and gives a good introduct
 * [Molecular Biology of the Cell](http://www.amazon.com/Molecular-Biology-Cell-100-Cases/dp/0815344325) by Alberts et al  
 The standard cell biology text book. Useful reference to have when you encounter an unfamiliar term.
 * [Exploring Personal Genomics](http://www.amazon.com/Exploring-Personal-Genomics-Joel-Dudley/dp/0199644497) by Joel T. Dudley and Konrad J. Karczewski  
-Comes at the field from a practitioners point of view. Useful coverage of using data science techniques with genomic data. 
+Comes at the field from a practitioner's point of view. Useful coverage of using data science techniques with genomic data. 
 
 ## Bioinformatics Specs
 It's worth reading the [Sequence Alignment/Map (SAM/BAM) Format Specification](https://samtools.github.io/hts-specs/SAMv1.pdf) and the [Variant Call Format (VCF) Specification](https://samtools.github.io/hts-specs/VCFv4.2.pdf), since these are the _de facto_ storage formats for genomic data.
